@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookies Policy · Aurevia Mossmere Canopy</title>
+  <!-- unique typography: "Fraunces" for headings, "Inter" for body · moss, umber, clay -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+  <style>
+    /* ----- reset & base (same as main) ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f5f0e9;
+      font-family: 'Inter', sans-serif;
+      color: #2f2a24;
+      line-height: 1.7;
+      padding: 0 1rem;
+    }
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      background: #fcf9f5;
+      box-shadow: 0 20px 60px rgba(60, 45, 30, 0.08);
+      border-radius: 2.5rem 2.5rem 1.5rem 1.5rem;
+      padding: 1.8rem 2.5rem 0.5rem;
+      position: relative;
+    }
+    h1, h2, h3, h4, .site-title {
+      font-family: 'Fraunces', serif;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: #2f3a2b;
+    }
+    h1 {
+      font-size: 2.6rem;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    h2 {
+      font-size: 2rem;
+      margin: 1.8rem 0 0.8rem;
+      border-bottom: 3px solid #dacbb8;
+      padding-bottom: 0.25rem;
+    }
+    .text-moss { color: #3b5a3b; }
+    a {
+      color: #4f6b3e;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: 0.2s;
+    }
+    a:hover { border-bottom-color: #4f6b3e; }
+    /* ----- header / nav ----- */
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 0 1.2rem;
+      border-bottom: 2px solid #e5dbcf;
+      flex-wrap: wrap;
+    }
+    .site-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      background: linear-gradient(145deg, #3b5a3b, #5f7e4a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .site-title span { font-weight: 300; font-style: italic; }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .nav-links a { border-bottom: none; color: #3a3a32; }
+    .nav-links a:hover { color: #4f6b3e; border-bottom: 2px solid #4f6b3e; padding-bottom: 0.2rem; }
+    /* ----- hero (cookies) ----- */
+    .hero-cookies {
+      background: #eae3d7;
+      padding: 2.8rem 3rem 2.2rem;
+      margin: 1.8rem 0 2rem;
+      border-radius: 0.5rem 3rem 0.5rem 3rem;
+      border-right: 12px solid #6b8c5c;
+      box-shadow: inset 0 -6px 0 #b8a58e;
+      background-image: radial-gradient(circle at 30% 80%, rgba(100, 130, 80, 0.08) 0%, transparent 50%);
+    }
+    .hero-cookies h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.25rem;
+    }
+    .hero-cookies p {
+      font-size: 1.15rem;
+      max-width: 80%;
+      color: #3e3a32;
+    }
+    /* ----- cookie content (cards and sections) ----- */
+    .privacy-section {
+      background: #fcfaf7;
+      border-radius: 2rem 0.5rem 2rem 0.5rem;
+      padding: 2rem 2rem 1.8rem;
+      margin: 1.8rem 0;
+      border: 1px solid #ede7de;
+      box-shadow: 0 12px 28px -12px rgba(60, 50, 35, 0.06);
+    }
+    .privacy-section h3 {
+      font-size: 1.6rem;
+      margin-bottom: 0.8rem;
+      color: #2f3a2b;
+    }
+    .privacy-section p, .privacy-section li {
+      color: #3e3a32;
+    }
+    .privacy-section ul {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 0.5rem;
+    }
+    .privacy-section li {
+      padding: 0.4rem 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+    }
+    .privacy-section li::before {
+      content: "🍪";
+      font-size: 1.1rem;
+      display: inline-block;
+      width: 1.6rem;
+      flex-shrink: 0;
+      color: #6b5c3e;
+    }
+    .dot-divider { width: 60px; height: 4px; background: #b8a58e; border-radius: 10px; margin: 0.5rem 0 1.5rem; }
+    .badge { background: #5f7e4a; color: white; padding: 0.1rem 1.2rem; border-radius: 40px; font-size: 0.7rem; }
+    .footer {
+      margin-top: 2.5rem;
+      padding: 1.8rem 0 0.5rem;
+      border-top: 2px solid #dacbb8;
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    /* responsive */
+    @media (max-width: 780px) {
+      .container { padding: 1rem; }
+      .hero-cookies p { max-width: 100%; }
+      .hero-cookies { padding: 1.8rem; }
+      .site-header { flex-direction: column; align-items: start; gap: 0.8rem; }
+      .nav-links { gap: 1.2rem; flex-wrap: wrap; }
+    }
+    /* decorative */
+    .img-leaf { background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120"><path d="M40 60 Q100 10 160 60 Q120 100 40 60" fill="%236b8c5c" opacity="0.15"/></svg>'); background-repeat: no-repeat; background-position: right bottom; background-size: 120px; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header -->
+  <header class="site-header">
+    <div class="site-title">Aurevia <span>Mossmere</span> Canopy</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html" style="border-bottom:2px solid #4f6b3e; padding-bottom:0.2rem;">Cookies Policy</a>
+    </nav>
+  </header>
+
+  <!-- HERO cookies -->
+  <div class="hero-cookies img-leaf">
+    <h1>🍪 Our cookie notice</h1>
+    <p>At Aurevia Mossmere Canopy, we use cookies to make your experience smoother, more personal, and deeply rooted in the digital forest. This policy explains what we collect and how you can manage your preferences.</p>
+    <div style="margin-top: 1.2rem; display: flex; flex-wrap: wrap; gap: 1rem;">
+      <span style="background: #fcf9f5; padding:0.2rem 1.5rem; border-radius:30px; font-size:0.85rem;">🔒  last updated: 7 July 2026</span>
+      <span style="background: #fcf9f5; padding:0.2rem 1.5rem; border-radius:30px; font-size:0.85rem;">📬  privacy@aureviamossmere.garden</span>
+    </div>
+  </div>
+
+  <!-- cookie content: sections -->
+  <div class="privacy-section">
+    <h3>1. What are cookies?</h3>
+    <div class="dot-divider"></div>
+    <p>Cookies are small text files that are stored on your device when you visit a website. They help us remember your preferences, understand how you interact with our content, and improve your overall experience. Think of them as little trail markers in the garden — they help us make your visit more pleasant.</p>
+  </div>
+
+  <div class="privacy-section">
+    <h3>2. Types of cookies we use</h3>
+    <div class="dot-divider"></div>
+    <p>We use a balanced mix of essential, functional, and analytic cookies. None of them are used for intrusive advertising or to track you across unrelated sites.</p>
+    <ul>
+      <li><strong>Essential cookies:</strong> necessary for the website to function properly (e.g., session management).</li>
+      <li><strong>Preference cookies:</strong> remember your language or region settings.</li>
+      <li><strong>Analytics cookies:</strong> help us count visits and see which pages are most popular (via privacy-friendly tools).</li>
+      <li><strong>Performance cookies:</strong> monitor load times and improve site speed.</li>
+    </ul>
+  </div>
+
+  <div class="privacy-section">
+    <h3>3. How we use cookie data</h3>
+    <div class="dot-divider"></div>
+    <p>We use the information from cookies to:</p>
+    <ul>
+      <li>Keep the website secure and working correctly.</li>
+      <li>Understand which articles and resources resonate most with our community.</li>
+      <li>Improve the layout, navigation, and overall user experience.</li>
+      <li>Ensure that any interactive elements (like forms) work as intended.</li>
+    </ul>
+    <p>We never sell or share cookie data with third parties for marketing purposes.</p>
+  </div>
+
+  <div class="privacy-section">
+    <h3>4. Your choices & control</h3>
+    <div class="dot-divider"></div>
+    <p>You are in control. You can manage or disable cookies at any time through your browser settings. Most browsers allow you to block or delete cookies, and you can set preferences for different sites. However, please note that disabling essential cookies may affect the functionality of some parts of our website.</p>
+    <p style="margin-top: 0.5rem;">Here are links to manage cookies in common browsers:</p>
+    <ul style="list-style: none; margin-top: 0.2rem;">
+      <li style="display: flex; align-items: center; gap:0.6rem; padding:0.2rem 0;">🔹 <a href="#" target="_blank">Chrome</a></li>
+      <li style="display: flex; align-items: center; gap:0.6rem; padding:0.2rem 0;">🔹 <a href="#" target="_blank">Firefox</a></li>
+      <li style="display: flex; align-items: center; gap:0.6rem; padding:0.2rem 0;">🔹 <a href="#" target="_blank">Safari</a></li>
+      <li style="display: flex; align-items: center; gap:0.6rem; padding:0.2rem 0;">🔹 <a href="#" target="_blank">Edge</a></li>
+    </ul>
+  </div>
+
+  <div class="privacy-section">
+    <h3>5. Third-party cookies</h3>
+    <div class="dot-divider"></div>
+    <p>We occasionally embed content from trusted partners (such as videos or event calendars). These services may set their own cookies. We only work with partners who are transparent about their cookie usage and respect user privacy. We encourage you to review their policies as well.</p>
+  </div>
+
+  <div class="privacy-section">
+    <h3>6. Updates to this policy</h3>
+    <div class="dot-divider"></div>
+    <p>We may update this Cookies Policy to reflect changes in technology, legal requirements, or our own practices. Any updates will be posted here with a revised effective date. We recommend checking back periodically to stay informed.</p>
+  </div>
+
+  <!-- quick preferences / consent reminder -->
+  <div style="background: #eae3d7; border-radius: 0.5rem 2rem 0.5rem 2rem; padding: 1.8rem 2rem; margin: 2rem 0 1rem; border-right: 6px solid #6b8c5c;">
+    <h4 style="font-size: 1.2rem; color: #2f3a2b;">🍪  Manage your cookie preferences</h4>
+    <ul style="list-style: none; margin-top: 0.5rem; display: flex; flex-wrap: wrap; gap: 1.2rem;">
+      <li style="display: flex; align-items: center; gap: 0.4rem;">✅ <strong>Essential</strong> – always active</li>
+      <li style="display: flex; align-items: center; gap: 0.4rem;">⚙️ <strong>Preferences</strong> – opt out anytime</li>
+      <li style="display: flex; align-items: center; gap: 0.4rem;">📊 <strong>Analytics</strong> – opt out anytime</li>
+    </ul>
+    <p style="margin-top: 0.8rem; font-size: 0.95rem;">You can adjust these settings in your browser, or contact us at <a href="mailto:privacy@aureviamossmere.garden">privacy@aureviamossmere.garden</a> for assistance.</p>
+  </div>
+
+  <!-- trust / location -->
+  <div style="margin: 2rem 0 0.5rem; border-radius: 2rem 0.5rem; background: #eae3d7; padding: 1.2rem 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;">
+    <span style="font-weight:500; color:#2f3a2b;">📍 Mossmere Valley · nestled in the northern forest</span>
+    <span style="background: #fcf9f5; padding:0.2rem 1.5rem; border-radius:30px; font-size:0.85rem;">We are a digital & physical garden sanctuary</span>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <span>© 2026 Aurevia Mossmere Canopy · cultivated with care</span>
+    <span>🌱  essays · guides · library</span>
+  </footer>
+
+</div><!-- end container -->
+</body>
+</html>

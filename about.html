@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About · Aurevia Mossmere Canopy</title>
+  <!-- unique typography: "Fraunces" for headings, "Inter" for body · moss, umber, clay -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+  <style>
+    /* ----- reset & base (same as main) ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f5f0e9;
+      font-family: 'Inter', sans-serif;
+      color: #2f2a24;
+      line-height: 1.7;
+      padding: 0 1rem;
+    }
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      background: #fcf9f5;
+      box-shadow: 0 20px 60px rgba(60, 45, 30, 0.08);
+      border-radius: 2.5rem 2.5rem 1.5rem 1.5rem;
+      padding: 1.8rem 2.5rem 0.5rem;
+      position: relative;
+    }
+    /* ----- typography & colour ----- */
+    h1, h2, h3, h4, .site-title {
+      font-family: 'Fraunces', serif;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: #2f3a2b;
+    }
+    h1 {
+      font-size: 2.6rem;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    h2 {
+      font-size: 2rem;
+      margin: 1.8rem 0 0.8rem;
+      border-bottom: 3px solid #dacbb8;
+      padding-bottom: 0.25rem;
+    }
+    h3 {
+      font-size: 1.4rem;
+      margin: 1.5rem 0 0.5rem;
+      font-weight: 600;
+    }
+    .text-moss { color: #3b5a3b; }
+    .bg-umber { background: #c9b7a2; }
+    a {
+      color: #4f6b3e;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: 0.2s;
+    }
+    a:hover { border-bottom-color: #4f6b3e; }
+    /* ----- header / nav ----- */
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 0 1.2rem;
+      border-bottom: 2px solid #e5dbcf;
+      flex-wrap: wrap;
+    }
+    .site-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      background: linear-gradient(145deg, #3b5a3b, #5f7e4a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .site-title span { font-weight: 300; font-style: italic; }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .nav-links a { border-bottom: none; color: #3a3a32; }
+    .nav-links a:hover { color: #4f6b3e; border-bottom: 2px solid #4f6b3e; padding-bottom: 0.2rem; }
+    /* ----- about hero (unique) ----- */
+    .about-hero {
+      background: #eae3d7;
+      padding: 2.8rem 3rem 2.2rem;
+      margin: 1.8rem 0 2rem;
+      border-radius: 3rem 0.5rem 3rem 0.5rem;
+      background-image: radial-gradient(circle at 70% 20%, rgba(100, 120, 80, 0.12) 0%, transparent 50%);
+      border-right: 12px solid #6b8c5c;
+      box-shadow: inset 0 -6px 0 #b8a58e;
+    }
+    .about-hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+    }
+    .about-hero p {
+      font-size: 1.15rem;
+      max-width: 80%;
+      color: #3e3a32;
+      font-weight: 400;
+      margin-top: 0.5rem;
+    }
+    .about-hero .badge-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 1.8rem;
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 2px dashed #b8a58e;
+    }
+    .about-hero .badge-group span {
+      background: #fcf9f5;
+      padding: 0.2rem 1.5rem;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #3b5a3b;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.02);
+    }
+    /* cards */
+    .grid-2col, .grid-3col {
+      display: grid;
+      gap: 2rem;
+      margin: 2rem 0 1.5rem;
+    }
+    .grid-2col { grid-template-columns: 1fr 1fr; }
+    .grid-3col { grid-template-columns: repeat(3,1fr); }
+
+    .card {
+      background: #fcfaf7;
+      border-radius: 2rem 0.5rem 2rem 0.5rem;
+      padding: 1.8rem 1.8rem 1.5rem;
+      box-shadow: 0 12px 28px -12px rgba(60, 50, 35, 0.10);
+      border: 1px solid #ede7de;
+      transition: all 0.1s ease;
+    }
+    .card:hover {
+      border-color: #b8a58e;
+      box-shadow: 0 20px 30px -18px #3b3a2e30;
+    }
+    .card h3 { margin-top: 0.2rem; }
+    .card .meta { font-size: 0.8rem; color: #6f6a5f; letter-spacing: 0.3px; }
+    .card .excerpt { margin: 0.5rem 0 0.8rem; }
+    .card .tag {
+      background: #dacbb8;
+      padding: 0.2rem 1rem;
+      border-radius: 30px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #2f3a2b;
+      display: inline-block;
+    }
+    .card-img {
+      width: 100%;
+      height: 140px;
+      background: #cdbfae;
+      border-radius: 1.2rem 0.3rem 1.2rem 0.3rem;
+      margin-bottom: 0.8rem;
+      background-size: cover;
+      background-position: center;
+      background-blend-mode: overlay;
+    }
+    .img-about-team { background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400"><rect width="800" height="400" fill="%23b7a48b"/><circle cx="200" cy="180" r="70" fill="%236b8c5c" opacity="0.3"/><circle cx="600" cy="220" r="100" fill="%234f6b3e" opacity="0.2"/><path d="M0 280 L800 200 L800 400 L0 400 Z" fill="%233b5a3b" opacity="0.1"/></svg>'); }
+    .img-about-values { background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><rect width="600" height="300" fill="%23c9b7a2"/><circle cx="300" cy="150" r="80" fill="%235f7e4a" opacity="0.25"/><path d="M0 180 Q200 100 600 220 L600 300 L0 300 Z" fill="%234f6b3e" opacity="0.15"/></svg>'); }
+    .img-about-mission { background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><rect width="400" height="200" fill="%23dacbb8"/><circle cx="200" cy="100" r="60" fill="%236b8c5c" opacity="0.3"/><rect x="270" y="60" width="70" height="70" fill="%233b5a3b" opacity="0.2"/></svg>'); }
+    /* about specific */
+    .about-story {
+      background: #f5f0e9;
+      padding: 1.8rem 2.2rem;
+      border-radius: 2rem 0.5rem 2rem 0.5rem;
+      margin: 1.5rem 0;
+    }
+    .signature {
+      font-family: 'Fraunces', serif;
+      font-weight: 300;
+      font-size: 1.4rem;
+      color: #3b5a3b;
+      margin-top: 1rem;
+    }
+    .values-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin: 1.2rem 0;
+    }
+    .values-list .value-item {
+      background: #fcf9f5;
+      padding: 0.5rem 1.5rem 0.5rem 1rem;
+      border-radius: 40px;
+      border-left: 6px solid #6b8c5c;
+      font-weight: 500;
+    }
+    .newsletter {
+      background: #eae3d7;
+      padding: 2.5rem 2rem;
+      border-radius: 4rem 1rem 4rem 1rem;
+      margin: 2.5rem 0 1.5rem;
+      text-align: center;
+    }
+    .newsletter input {
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 40px;
+      width: 280px;
+      font-size: 0.95rem;
+      background: #fcf9f5;
+      margin: 0.5rem;
+    }
+    .newsletter button {
+      background: #3b5a3b;
+      border: none;
+      color: white;
+      padding: 0.8rem 2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+    }
+    .site-footer {
+      margin-top: 2.5rem;
+      padding: 1.8rem 0 0.5rem;
+      border-top: 2px solid #dacbb8;
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    @media (max-width: 780px) {
+      .container { padding: 1rem; }
+      .grid-2col, .grid-3col { grid-template-columns: 1fr; }
+      .about-hero p { max-width: 100%; }
+      .about-hero { padding: 1.8rem; }
+      .site-header { flex-direction: column; align-items: start; gap: 0.8rem; }
+      .nav-links { gap: 1.2rem; flex-wrap: wrap; }
+    }
+    .dot-divider { width: 60px; height: 4px; background: #b8a58e; border-radius: 10px; margin: 0.5rem 0 1.5rem; }
+    .badge { background: #5f7e4a; color: white; padding: 0.1rem 1.2rem; border-radius: 40px; font-size: 0.7rem; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header -->
+  <header class="site-header">
+    <div class="site-title">Aurevia <span>Mossmere</span> Canopy</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" style="border-bottom: 2px solid #4f6b3e; padding-bottom: 0.2rem;">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </nav>
+  </header>
+
+  <!-- about hero -->
+  <div class="about-hero">
+    <h1>Rooted in wisdom,<br>grown with care</h1>
+    <p>Aurevia Mossmere Canopy is more than a gardening site — it’s a quiet rebellion against fast gardening. We are a small collective of horticulturists, ecologists, and storytellers who believe that the best gardens are built slowly, with deep observation and respect for the land.</p>
+    <div class="badge-group">
+      <span>🌳  since 2016</span>
+      <span>📚  200+ essays</span>
+      <span>🌱  no‑dig advocates</span>
+      <span>🧑‍🌾  permaculture designers</span>
+    </div>
+  </div>
+
+  <!-- story & mission (with 2 images) -->
+  <div class="grid-2col">
+    <div class="card">
+      <div class="card-img img-about-team"></div>
+      <h3>Our story</h3>
+      <p>The Canopy began as a garden journal in a coastal temperate rainforest. Over a decade, it grew into a living archive of practical ecology — rooted in daily practice, not theory. We’ve worked in clay, sand, and loam; in city lots and rural acres.</p>
+      <p>Our name honours the moss‑draped trees that shelter the understory, much like we hope to shelter and nurture the next generation of gardeners.</p>
+      <div class="signature">— Aurevia Mossmere</div>
+    </div>
+    <div class="card">
+      <div class="card-img img-about-mission"></div>
+      <h3>Our mission</h3>
+      <p>To cultivate a deeper, more resilient gardening culture. We share <strong>evidence‑based, climate‑conscious</strong> knowledge that empowers you to grow food, restore habitat, and find joy in the process.</p>
+      <p>We are committed to:</p>
+      <ul style="margin-left:1.2rem; margin-top:0.5rem;">
+        <li>Regenerative soil practices</li>
+        <li>Heirloom and open‑pollinated seeds</li>
+        <li>Low‑tech, high‑wisdom solutions</li>
+        <li>Accessible education for all</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- values (unique) -->
+  <h2>What we stand for</h2>
+  <div class="values-list">
+    <span class="value-item">🌿  Living soil first</span>
+    <span class="value-item">🔄  Closed‑loop systems</span>
+    <span class="value-item">🌳  Perennial abundance</span>
+    <span class="value-item">🧠  Observation over intervention</span>
+    <span class="value-item">🤝  Community & sharing</span>
+  </div>
+
+  <!-- team / contributors (3 cards) -->
+  <h2>Voices behind the canopy</h2>
+  <div class="grid-3col">
+    <div class="card">
+      <h3>Aurevia Mossmere</h3>
+      <div class="meta">founder · ecologist</div>
+      <p>With 20 years in regenerative horticulture, Aurevia designs forest gardens and teaches soil biology. She writes about the intersection of ecology and culture.</p>
+    </div>
+    <div class="card">
+      <h3>Elias Thorn</h3>
+      <div class="meta">head of research</div>
+      <p>Elias is a plant physiologist and seed saver. He manages our trial gardens and contributes in‑depth articles on grafting, propagation, and plant genetics.</p>
+    </div>
+    <div class="card">
+      <h3>Mira Canopy</h3>
+      <div class="meta">editor & community lead</div>
+      <p>Mira brings a decade of garden education and storytelling. She curates the monthly letters, interviews growers, and keeps the Canopy connected.</p>
+    </div>
+  </div>
+
+  <!-- what we offer (resource summary) -->
+  <div style="display: flex; flex-wrap: wrap; gap: 2rem; margin: 1.8rem 0;">
+    <div style="flex:1; background: #f5f0e9; padding: 1.5rem 2rem; border-radius: 2rem 0.5rem;">
+      <h3 style="margin-top:0;">📘  The Canopy library</h3>
+      <p>Over 200 articles, guides, and case studies — all free and ad‑free. From soil microbiology to pruning techniques, every piece is peer‑reviewed by our team.</p>
+    </div>
+    <div style="flex:1; background: #eae3d7; padding: 1.5rem 2rem; border-radius: 2rem 0.5rem;">
+      <h3 style="margin-top:0;">🌱  Monthly letters</h3>
+      <p>Our newsletter is a curated blend of seasonal wisdom, reader questions, and behind‑the‑scenes notes from the garden. No spam, only substance.</p>
+    </div>
+  </div>
+
+  <!-- FAQ about the site -->
+  <h2>About the Canopy — FAQ</h2>
+  <div class="faq-item" style="border-bottom:1px solid #ddd6ca; padding: 0.8rem 0;"><strong>Is this a commercial site?</strong><p>No. We are a non‑profit educational project. We do not sell products or run ads. Everything is funded by donations and our own work.</p></div>
+  <div class="faq-item" style="border-bottom:1px solid #ddd6ca; padding: 0.8rem 0;"><strong>Can I contribute?</strong><p>Yes! We welcome guest essays, research notes, and garden stories. Reach out via our contact page.</p></div>
+  <div class="faq-item" style="border-bottom:1px solid #ddd6ca; padding: 0.8rem 0;"><strong>How do you ensure accuracy?</strong><p>Our team includes accredited horticulturists and ecologists. Every article is fact‑checked and updated regularly.</p></div>
+
+  <!-- newsletter -->
+  <div class="newsletter">
+    <h3 style="font-size:1.8rem;">Stay connected</h3>
+    <p>Subscribe to our monthly letter — no fluff, only enduring garden wisdom.</p>
+    <input type="email" placeholder="you@canopy.com" aria-label="email">
+    <button>Subscribe</button>
+  </div>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <span>© 2026 Aurevia Mossmere Canopy · cultivated with care</span>
+    <span>🌱  essays · guides · library</span>
+  </footer>
+
+</div><!-- end container -->
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms · Aurevia Mossmere Canopy</title>
+  <!-- unique typography: "Fraunces" for headings, "Inter" for body · moss, umber, clay -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+  <style>
+    /* ----- reset & base (same as main) ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f5f0e9;
+      font-family: 'Inter', sans-serif;
+      color: #2f2a24;
+      line-height: 1.7;
+      padding: 0 1rem;
+    }
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      background: #fcf9f5;
+      box-shadow: 0 20px 60px rgba(60, 45, 30, 0.08);
+      border-radius: 2.5rem 2.5rem 1.5rem 1.5rem;
+      padding: 1.8rem 2.5rem 0.5rem;
+      position: relative;
+    }
+    /* ----- typography & colour ----- */
+    h1, h2, h3, h4, .site-title {
+      font-family: 'Fraunces', serif;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: #2f3a2b;
+    }
+    h1 {
+      font-size: 2.6rem;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    h2 {
+      font-size: 2rem;
+      margin: 1.8rem 0 0.8rem;
+      border-bottom: 3px solid #dacbb8;
+      padding-bottom: 0.25rem;
+    }
+    h3 {
+      font-size: 1.4rem;
+      margin: 1.5rem 0 0.5rem;
+      font-weight: 600;
+    }
+    .text-moss { color: #3b5a3b; }
+    .bg-umber { background: #c9b7a2; }
+    a {
+      color: #4f6b3e;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: 0.2s;
+    }
+    a:hover { border-bottom-color: #4f6b3e; }
+    /* ----- header / nav ----- */
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 0 1.2rem;
+      border-bottom: 2px solid #e5dbcf;
+      flex-wrap: wrap;
+    }
+    .site-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      background: linear-gradient(145deg, #3b5a3b, #5f7e4a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .site-title span { font-weight: 300; font-style: italic; }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .nav-links a { border-bottom: none; color: #3a3a32; }
+    .nav-links a:hover { color: #4f6b3e; border-bottom: 2px solid #4f6b3e; padding-bottom: 0.2rem; }
+    /* terms hero */
+    .terms-hero {
+      background: #eae3d7;
+      padding: 2.8rem 3rem 2.2rem;
+      margin: 1.8rem 0 2rem;
+      border-radius: 3rem 0.5rem 3rem 0.5rem;
+      background-image: radial-gradient(circle at 30% 70%, rgba(100, 120, 80, 0.12) 0%, transparent 60%);
+      border-left: 12px solid #6b8c5c;
+      box-shadow: inset 0 -6px 0 #b8a58e;
+    }
+    .terms-hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+    }
+    .terms-hero p {
+      font-size: 1.15rem;
+      max-width: 80%;
+      color: #3e3a32;
+      font-weight: 400;
+      margin-top: 0.5rem;
+    }
+    .terms-hero .badge-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 1.8rem;
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 2px dashed #b8a58e;
+    }
+    .terms-hero .badge-group span {
+      background: #fcf9f5;
+      padding: 0.2rem 1.5rem;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #3b5a3b;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.02);
+    }
+    /* cards & sections */
+    .card {
+      background: #fcfaf7;
+      border-radius: 2rem 0.5rem 2rem 0.5rem;
+      padding: 1.8rem 1.8rem 1.5rem;
+      box-shadow: 0 12px 28px -12px rgba(60, 50, 35, 0.10);
+      border: 1px solid #ede7de;
+      transition: all 0.1s ease;
+      margin: 1.5rem 0;
+    }
+    .card:hover {
+      border-color: #b8a58e;
+      box-shadow: 0 20px 30px -18px #3b3a2e30;
+    }
+    .card h3 { margin-top: 0.2rem; }
+    .dot-divider { width: 60px; height: 4px; background: #b8a58e; border-radius: 10px; margin: 0.5rem 0 1.5rem; }
+    .terms-list {
+      list-style: none;
+      padding: 0;
+    }
+    .terms-list li {
+      padding: 0.8rem 0.8rem 0.8rem 1.8rem;
+      border-bottom: 1px solid #ede7de;
+      position: relative;
+    }
+    .terms-list li::before {
+      content: "⏺";
+      color: #6b8c5c;
+      font-size: 0.8rem;
+      position: absolute;
+      left: 0;
+      top: 0.9rem;
+    }
+    .terms-list li:last-child { border-bottom: none; }
+    .highlight-box {
+      background: #f5f0e9;
+      padding: 1.8rem 2.2rem;
+      border-radius: 2rem 0.5rem 2rem 0.5rem;
+      margin: 1.5rem 0;
+      border-left: 8px solid #6b8c5c;
+    }
+    .signature {
+      font-family: 'Fraunces', serif;
+      font-weight: 300;
+      font-size: 1.4rem;
+      color: #3b5a3b;
+      margin-top: 1rem;
+    }
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin: 1.5rem 0;
+    }
+    .newsletter {
+      background: #eae3d7;
+      padding: 2.5rem 2rem;
+      border-radius: 4rem 1rem 4rem 1rem;
+      margin: 2.5rem 0 1.5rem;
+      text-align: center;
+    }
+    .newsletter input {
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 40px;
+      width: 280px;
+      font-size: 0.95rem;
+      background: #fcf9f5;
+      margin: 0.5rem;
+    }
+    .newsletter button {
+      background: #3b5a3b;
+      border: none;
+      color: white;
+      padding: 0.8rem 2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+    }
+    .site-footer {
+      margin-top: 2.5rem;
+      padding: 1.8rem 0 0.5rem;
+      border-top: 2px solid #dacbb8;
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    @media (max-width: 780px) {
+      .container { padding: 1rem; }
+      .grid-2col { grid-template-columns: 1fr; }
+      .terms-hero p { max-width: 100%; }
+      .terms-hero { padding: 1.8rem; }
+      .site-header { flex-direction: column; align-items: start; gap: 0.8rem; }
+      .nav-links { gap: 1.2rem; flex-wrap: wrap; }
+    }
+    .badge { background: #5f7e4a; color: white; padding: 0.1rem 1.2rem; border-radius: 40px; font-size: 0.7rem; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header (same as main, about) -->
+  <header class="site-header">
+    <div class="site-title">Aurevia <span>Mossmere</span> Canopy</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html" style="border-bottom: 2px solid #4f6b3e; padding-bottom: 0.2rem;">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </nav>
+  </header>
+
+  <!-- terms hero -->
+  <div class="terms-hero">
+    <h1>Terms of service</h1>
+    <p>This page describes the terms under which you may use the Aurevia Mossmere Canopy website. By using the site, you agree to these terms.</p>
+    <div class="badge-group">
+      <span>📅  last updated: 07 July 2026</span>
+      <span>📄  version 2.3</span>
+      <span>🌱  non‑profit educational</span>
+    </div>
+  </div>
+
+  <!-- main terms content -->
+  <div class="card">
+    <h3>1. Acceptance of terms</h3>
+    <p>By accessing or using the Aurevia Mossmere Canopy website (the “Site”), you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any part of these terms, you must not use the Site.</p>
+  </div>
+
+  <div class="card">
+    <h3>2. Use of content</h3>
+    <p>All content provided on the Site — including articles, guides, images, and graphics — is for informational and educational purposes only. You may not reproduce, distribute, or commercially exploit any content without express written permission from Aurevia Mossmere Canopy.</p>
+    <ul class="terms-list" style="margin-top:0.8rem;">
+      <li><strong>Personal use:</strong> You may print or save articles for personal, non‑commercial use.</li>
+      <li><strong>Attribution:</strong> If you share our content, you must give clear credit to Aurevia Mossmere Canopy and link back to the original page.</li>
+      <li><strong>No derivative works:</strong> You may not alter, transform, or build upon our content without permission.</li>
+    </ul>
+  </div>
+
+  <div class="grid-2col">
+    <div class="card">
+      <h3>3. User contributions</h3>
+      <p>We welcome comments, questions, and guest submissions. By submitting content to the Site (e.g., via contact forms or guest essays), you grant us a non‑exclusive, royalty‑free, perpetual license to publish, edit, and distribute your contribution.</p>
+      <p>You retain ownership of your work, but we may use it for educational purposes on the Site and in our newsletter.</p>
+    </div>
+    <div class="card">
+      <h3>4. Privacy & data</h3>
+      <p>We respect your privacy. Our data practices are described in our <a href="privacy.html">Privacy Policy</a> and <a href="cookies.html">Cookies Policy</a>. We do not sell or trade your personal information.</p>
+      <p>By using the Site, you consent to the collection and use of information as described in those policies.</p>
+    </div>
+  </div>
+
+  <div class="highlight-box">
+    <h3 style="margin-top:0;">5. Intellectual property</h3>
+    <p>All trademarks, logos, and service marks displayed on the Site are the property of Aurevia Mossmere Canopy or their respective owners. You may not use any of these without prior written consent.</p>
+    <p>The Site itself, including its design, layout, and structure, is protected by copyright and other intellectual property laws.</p>
+  </div>
+
+  <div class="card">
+    <h3>6. Disclaimers & limitations</h3>
+    <p>The content on the Site is provided “as is” and without warranties of any kind, either express or implied. We do not guarantee the accuracy, completeness, or usefulness of any information.</p>
+    <ul class="terms-list">
+      <li><strong>No professional advice:</strong> Our content is for educational purposes only and does not constitute professional horticultural, ecological, or legal advice.</li>
+      <li><strong>Liability:</strong> To the fullest extent permitted by law, Aurevia Mossmere Canopy shall not be liable for any damages arising from the use of the Site.</li>
+      <li><strong>External links:</strong> We may link to third‑party sites; we are not responsible for their content or practices.</li>
+    </ul>
+  </div>
+
+  <div class="grid-2col">
+    <div class="card">
+      <h3>7. Termination</h3>
+      <p>We reserve the right to terminate or restrict your access to the Site at any time, without notice, for any reason, including violation of these terms.</p>
+    </div>
+    <div class="card">
+      <h3>8. Governing law</h3>
+      <p>These Terms shall be governed by and construed in accordance with the laws of the state where Aurevia Mossmere Canopy is based, without regard to its conflict of law provisions.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>9. Changes to terms</h3>
+    <p>We may update these Terms from time to time. The revised version will be posted on this page with an updated “last modified” date. Your continued use of the Site after any changes constitutes your acceptance of the new Terms.</p>
+    <p><strong>Last modified:</strong> 07 July 2026</p>
+  </div>
+
+  <!-- short FAQ about terms -->
+  <h2>Quick clarifications</h2>
+  <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1rem 0 1.5rem;">
+    <div style="flex:1; background: #f5f0e9; padding: 1.5rem 2rem; border-radius: 2rem 0.5rem;">
+      <h3 style="margin-top:0;">📬  Can I quote the Canopy?</h3>
+      <p>Yes, for non‑commercial purposes. Please provide a clear citation and link back to the original article.</p>
+    </div>
+    <div style="flex:1; background: #eae3d7; padding: 1.5rem 2rem; border-radius: 2rem 0.5rem;">
+      <h3 style="margin-top:0;">🔒  Is my data safe?</h3>
+      <p>Yes. We take reasonable measures to protect your data. See our <a href="privacy.html">Privacy Policy</a> for details.</p>
+    </div>
+  </div>
+
+  <!-- newsletter -->
+  <div class="newsletter">
+    <h3 style="font-size:1.8rem;">Stay connected</h3>
+    <p>Subscribe to our monthly letter — no fluff, only enduring garden wisdom.</p>
+    <input type="email" placeholder="you@canopy.com" aria-label="email">
+    <button>Subscribe</button>
+  </div>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <span>© 2026 Aurevia Mossmere Canopy · cultivated with care</span>
+    <span>🌱  essays · guides · library</span>
+  </footer>
+
+</div><!-- end container -->
+</body>
+</html>
